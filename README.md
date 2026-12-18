@@ -2,7 +2,7 @@
 
 Repo tweak cho **iPhone 8, iOS 16.7.16, jailbreak bằng palera1n** (gói rootless là chính, có thêm rootful).
 
-Địa chỉ repo: `https://soultired.github.io/tweak/`
+Repo: https://soultired.github.io/tweak/
 
 Mở trang trên bằng iPhone rồi bấm vào Sileo hoặc Zebra để tự thêm repo. Hoặc thêm tay địa chỉ trên vào app quản lý gói.
 
