@@ -1,0 +1,40 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#b26c91",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "DoiTenMay",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "DoiTenMay"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Đổi dòng Tên kiểu máy trong Cài đặt → Cài đặt chung → Giới thiệu thành iPhone 16 Pro Max. Chỉ đổi chữ hiển thị, không đổi gì khác. Dành cho iPhone 8, iOS 16."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "aleoo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Thiết bị",
+          "text": "iPhone 8 · iOS 16"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Bản rootless đã chạy trên iOS 16.7.16. Bản rootful chưa thử trên máy."
+        }
+      ]
+    }
+  ]
+}

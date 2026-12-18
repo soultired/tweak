@@ -1,0 +1,15 @@
+Package: aleoo.doitenmay-rootless
+Name: DoiTenMay
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: aleoo
+Author: aleoo
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate
+Description: Đổi tên kiểu máy trong Cài đặt thành iPhone 16 Pro Max.
+Conflicts: aleoo.doitenmay-rootful, local.rajok.doitenmay-rootless, local.rajok.doitenmay-rootful, com.bo.doitenmay
+Replaces: local.rajok.doitenmay-rootless, local.rajok.doitenmay-rootful, com.bo.doitenmay
+Homepage: https://github.com/soultired/tweak
+Icon: https://soultired.github.io/tweak/CydiaIcon.png
+Depiction: https://soultired.github.io/tweak/depictions/doitenmay.html
+SileoDepiction: https://soultired.github.io/tweak/depictions/doitenmay.json

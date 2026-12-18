@@ -1,0 +1,25 @@
+Origin: aleoo
+Label: aleoo Repo
+Suite: stable
+Codename: danhiem
+Version: 1.0
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Gói của aleoo cho iPhone 8, iOS 16
+Date: Fri, 18 Dec 2026 10:38:27 GMT
+Icon: https://soultired.github.io/tweak/CydiaIcon.png
+MD5Sum:
+ ddad8ac96c803dc14ad6f7fbe63e57cd             6337 Packages
+ 43559e794cf595dc7f729b2a842feb23             1776 Packages.gz
+ cdd4de3b26e0f2c494cf720d0179ca02             1983 Packages.bz2
+ 2243a3ae3525054a4c02dc7e43ea97ef             1704 Packages.xz
+SHA256:
+ 4c84b5a7d4e8f6f0cbbcdb3030f75a48d6873354e27939e43cdc67d2e81d12e1             6337 Packages
+ 10cbba115b229ae1bfdb05c55236a27294c3ea5e82722046ca82bdb803198b32             1776 Packages.gz
+ 38bfdb2cdffd13db44ebf2cd1ddfff63d529fe3998b61e5b80993e70011b83fc             1983 Packages.bz2
+ a6b56501e7fd3ee019ade7c96cc49453edb3e99b7feb0b50424d4e42f1a39d8b             1704 Packages.xz
+SHA512:
+ c9cde2c024cd19fdea535c196d0a7069f2c86404e8cfd47e6d7885c6eebb3a1935ec9af672840ded9b996d3f448aa2875c36212e887a9d87910290d361cdc0b4             6337 Packages
+ 18a587db66573bb60a649d35ad938b9406a2c94bc0a5c78920c53ee303bfb5faeed2d22321c2a28e76f5cae2e94d8fc8603826df661781f9f17f63a1af55833d             1776 Packages.gz
+ 4b0605180fc23715b329ad794e050944a2e260f07b601f3ba21919c64b6493a75a543b9d15c9c09ec145d717acb7796b897d264301c4bd587e5a5aea381e6541             1983 Packages.bz2
+ 48add4c31825e2a1cbd2434dffa623ad36fd86272215962fe9ccfbed4a9aa12ffc037686d5a0ff9d2f4911c5974223147da6eaebbb91b84423d55f055593033c             1704 Packages.xz

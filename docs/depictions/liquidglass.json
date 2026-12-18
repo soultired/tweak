@@ -1,0 +1,40 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#b26c91",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Liquid Glass",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Liquid Glass"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Hiệu ứng kính lỏng cho Dock, thư mục, menu nhấn giữ, thông báo, Trung tâm điều khiển, màn hình khoá, và trong ứng dụng (bàn phím, thanh tab, công tắc). Mục nào nặng thì tắt trong Cài đặt."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "aleoo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Thiết bị",
+          "text": "iPhone 8 · iOS 16"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Dựa trên LiquidAss của dylv (CC BY-NC 4.0, chỉ dùng phi thương mại). Bản rút gọn cho iOS 16, chưa thử trên máy thật. Nếu backboardd lỗi liên tục, tweak tự vào chế độ an toàn. Cài đặt nằm ở Cài đặt → Liquid Glass."
+        }
+      ]
+    }
+  ]
+}

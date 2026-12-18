@@ -1,0 +1,15 @@
+Package: aleoo.liquidglass-rootless
+Name: Liquid Glass
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: Hiệu ứng kính lỏng (Liquid Glass) cho iOS 16. Bản rút gọn từ LiquidAss.
+Maintainer: aleoo
+Author: aleoo
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Conflicts: aleoo.liquidglass-rootful, dylv.liquidass, dylv.blurless
+Replaces: dylv.liquidass, dylv.blurless
+Homepage: https://github.com/soultired/tweak
+Icon: https://soultired.github.io/tweak/CydiaIcon.png
+Depiction: https://soultired.github.io/tweak/depictions/liquidglass.html
+SileoDepiction: https://soultired.github.io/tweak/depictions/liquidglass.json

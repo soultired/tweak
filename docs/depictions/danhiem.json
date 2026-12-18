@@ -1,0 +1,40 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#b26c91",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Đa Nhiệm",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Đa Nhiệm"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Vuốt kiểu iPhone X, thanh Home, dock nổi, nút đèn pin và camera ở màn hình khoá, chỉnh khoảng trống cho ứng dụng và bàn phím. Cài đặt bằng tiếng Việt. Dành cho iPhone 8, iOS 16."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.0.5"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "aleoo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Thiết bị",
+          "text": "iPhone 8 · iOS 16"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Bản rootless đã thử trên iOS 16.7.16. Bản rootful chưa thử trên máy."
+        }
+      ]
+    }
+  ]
+}
