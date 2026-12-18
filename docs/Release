@@ -6,20 +6,20 @@ Version: 1.0
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Gói của aleoo cho iPhone 8, iOS 16
-Date: Fri, 18 Dec 2026 10:38:27 GMT
+Date: Fri, 18 Dec 2026 11:22:54 GMT
 Icon: https://soultired.github.io/tweak/CydiaIcon.png
 MD5Sum:
- ddad8ac96c803dc14ad6f7fbe63e57cd             6337 Packages
- 43559e794cf595dc7f729b2a842feb23             1776 Packages.gz
- cdd4de3b26e0f2c494cf720d0179ca02             1983 Packages.bz2
- 2243a3ae3525054a4c02dc7e43ea97ef             1704 Packages.xz
+ bde9d9ca09b0df73ed08c8928e121b50             8438 Packages
+ 5c070a14d31a7f4ced33daab6539e135             2097 Packages.gz
+ 1366e44c03c9640ba7ea6f2cb66a083b             2249 Packages.bz2
+ 8f81c80859c71eb1cbcabb650b6c3558             1976 Packages.xz
 SHA256:
- 4c84b5a7d4e8f6f0cbbcdb3030f75a48d6873354e27939e43cdc67d2e81d12e1             6337 Packages
- 10cbba115b229ae1bfdb05c55236a27294c3ea5e82722046ca82bdb803198b32             1776 Packages.gz
- 38bfdb2cdffd13db44ebf2cd1ddfff63d529fe3998b61e5b80993e70011b83fc             1983 Packages.bz2
- a6b56501e7fd3ee019ade7c96cc49453edb3e99b7feb0b50424d4e42f1a39d8b             1704 Packages.xz
+ 0810e04fbbbeb3eea962a12a4eeb219ae7238f8233c48429def7515b5c78e2ee             8438 Packages
+ 0142b40c2964f2abb36155bf8427e0110aa55efced96acca1439e4e8b268f64f             2097 Packages.gz
+ 4c5be3a2bce1f6e1a5a49e075409bd826463aef28ff093c3b5d33ccd182944f6             2249 Packages.bz2
+ e464bcc2fa9bd199f485f6f02a8f90df22d0f90fb5e05336846f4330181dd80f             1976 Packages.xz
 SHA512:
- c9cde2c024cd19fdea535c196d0a7069f2c86404e8cfd47e6d7885c6eebb3a1935ec9af672840ded9b996d3f448aa2875c36212e887a9d87910290d361cdc0b4             6337 Packages
- 18a587db66573bb60a649d35ad938b9406a2c94bc0a5c78920c53ee303bfb5faeed2d22321c2a28e76f5cae2e94d8fc8603826df661781f9f17f63a1af55833d             1776 Packages.gz
- 4b0605180fc23715b329ad794e050944a2e260f07b601f3ba21919c64b6493a75a543b9d15c9c09ec145d717acb7796b897d264301c4bd587e5a5aea381e6541             1983 Packages.bz2
- 48add4c31825e2a1cbd2434dffa623ad36fd86272215962fe9ccfbed4a9aa12ffc037686d5a0ff9d2f4911c5974223147da6eaebbb91b84423d55f055593033c             1704 Packages.xz
+ 1132376b3f6e4bd6234157b9dbad2184a0d918b7382c5e7089d8c9c831b2943ce2e40bbc3933a473014433a543ff8bf03ebb1dde2763c6b549f4b956c4db9104             8438 Packages
+ 20bcf181c206bcd74cdbe15b62540e2c0fba38a32ce720ac96a4461584b7c934f536f6348a2b840cb580ed3ec04dfe44ee6c1a7b2dc18ad59029167199981740             2097 Packages.gz
+ fc2c77d8d51145153ebd8c5b07f7b6e632cf2da67da822cb7d3be01aa38654a141dd010d11ad5fe604ac672ddac1ae9149f9af7344d7682e833306c86acd4531             2249 Packages.bz2
+ 370f40b8eb72484ec40c5cd2b3172a12e9b725a92ac8fb9e37ee59ffcf68e52fe0944b649765e4fe85b5d8aa6fe3e83058b12ceacd21f5256d56005a0e50c84b             1976 Packages.xz

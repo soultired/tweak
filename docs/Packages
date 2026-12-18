@@ -1,5 +1,26 @@
 Package: aleoo.danhiem-rootful
 Name: Đa Nhiệm
+Version: 1.0.3
+Architecture: iphoneos-arm
+Maintainer: aleoo
+Author: aleoo
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.17)
+Description: Vuốt kiểu iPhone X, thanh Home, dock nổi cho iPhone 8 chạy iOS 16.
+Conflicts: aleoo.danhiem-rootless, local.rajok.xui-rootless, local.rajok.xui-rootful
+Replaces: local.rajok.xui-rootless, local.rajok.xui-rootful
+Homepage: https://github.com/soultired/tweak
+Icon: https://soultired.github.io/tweak/CydiaIcon.png
+Depiction: https://soultired.github.io/tweak/depictions/danhiem.html
+SileoDepiction: https://soultired.github.io/tweak/depictions/danhiem.json
+Filename: debs/aleoo.danhiem-rootful_1.0.3_iphoneos-arm.deb
+Size: 43816
+MD5sum: aba44335b21d15f3e07c5336e25301c1
+SHA256: cf178e2d3e4a9e88fc9c7ecb18a8692fc68737d5de3b647cbe18dd79aa1d11a9
+SHA512: 4805c3246b464546e83e507773ab0042ca75e91ac3668f50300bdb29841d6918b4c2eda93d7df80ad8bc774f7088a28036d083d755057e2b63e0831c17f6a313
+
+Package: aleoo.danhiem-rootful
+Name: Đa Nhiệm
 Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: aleoo
@@ -18,6 +39,27 @@ Size: 43950
 MD5sum: 01945b372242466e50d0b36b374f25b6
 SHA256: 07f99d1ade3ae0c3e7643f53f0e1ed371e9fdb466e9c0ca7fd2ec28ce751f5f0
 SHA512: e449e97ae15d43b8ec65af7e080468518b31bf5e0a0dfd35e1959dcd793674134b7b814eff2a97d47d6f71f20db91670d1cab67e3f972c850f17295a85e7d6db
+
+Package: aleoo.danhiem-rootless
+Name: Đa Nhiệm
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: aleoo
+Author: aleoo
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.17)
+Description: Vuốt kiểu iPhone X, thanh Home, dock nổi cho iPhone 8 chạy iOS 16.
+Conflicts: aleoo.danhiem-rootful, local.rajok.xui-rootless, local.rajok.xui-rootful
+Replaces: local.rajok.xui-rootless, local.rajok.xui-rootful
+Homepage: https://github.com/soultired/tweak
+Icon: https://soultired.github.io/tweak/CydiaIcon.png
+Depiction: https://soultired.github.io/tweak/depictions/danhiem.html
+SileoDepiction: https://soultired.github.io/tweak/depictions/danhiem.json
+Filename: debs/aleoo.danhiem-rootless_1.0.3_iphoneos-arm64.deb
+Size: 43852
+MD5sum: c78df302a4d027e3c128c5e86178513c
+SHA256: dec5e5c752abd70882bc9975a26c9cc9e0d489ecda95ef1c999c15803c14a606
+SHA512: 69ec7280027be68705fd49f61437a40f4b2a2429c5cfd4a9c92c55497386f9b92d68b604c4d050e9b88121aa5f03b8cfcff9bb494ae9a6c4f6a6618fd8e08cf4
 
 Package: aleoo.danhiem-rootless
 Name: Đa Nhiệm
@@ -58,9 +100,9 @@ Version: 1.2
 Installed-Size: 88
 Filename: debs/aleoo.doitenmay-rootful_1.2_iphoneos-arm.deb
 Size: 2970
-MD5sum: 708835852fac527a12ab5f129d65d361
-SHA256: c96e51bf2398c3a4c05ac22cc256198397dc8630d58bdc661c137fcb1d1dac08
-SHA512: 1f43982fa4070495b0d482fd72caa19944e567330c36e2fe9c917b2648972f93a18f586253baffc61f708ea07c75d174ac6f42b6b204c9a46bf2facd2164065f
+MD5sum: 7e783e2d60631c8bc0acfd9807d1ba2e
+SHA256: bf3617762a4b91b0ac2a145e4340b5548a16a51886a3d3b79b537d7970b1ebd2
+SHA512: a5b68666350d318d2721eac94c0129e7ce5947f71c57b81ccd8481a716147ceee5dfcebf5b94288e0ca49d29ef2e0da57365e2e440eace2f208f951cca6912dc
 
 Package: aleoo.doitenmay-rootless
 Name: DoiTenMay
@@ -79,10 +121,10 @@ Architecture: iphoneos-arm64
 Version: 1.2
 Installed-Size: 88
 Filename: debs/aleoo.doitenmay-rootless_1.2_iphoneos-arm64.deb
-Size: 3042
-MD5sum: 4c99d8b64f6c31feb4af6d25faefcb21
-SHA256: dbf33bb268758343d734a562726f666b51b091aa05ea7e3e71d32a6a5e5ebd53
-SHA512: 7b4daaf4fdbf60ba588721796db3b9c421a30cf9bf229a9a66d3c6f5681f76f254154e33a25a3746eb3bd4688caf8f99afa2b3e111c350296fba9365fdc3205d
+Size: 3050
+MD5sum: 1792537ca71de616cfd61cfe9f74a685
+SHA256: 4889907f8834fdc913201039c783b1fd7b98691517be2312aa96c3f0d654236b
+SHA512: 2fb1e7bbf689ad80f349697600bf5d0adbfe2228dbc4acdef8dd890108002422dceedcff05a6cd712c4d9dc4c1ba6424b53ba23426f8faad7efa099ea3c50968
 
 Package: aleoo.liquidglass-rootful
 Name: Liquid Glass
@@ -101,10 +143,10 @@ Architecture: iphoneos-arm
 Version: 1.0.1
 Installed-Size: 1284
 Filename: debs/aleoo.liquidglass-rootful_1.0.1_iphoneos-arm.deb
-Size: 362148
-MD5sum: 71aac576e266beac864382135e63043d
-SHA256: 160892e683f116b4965091384445d9722532cd23c5ab50e62218db1d41221e04
-SHA512: c216dd6cace7d4376e479b0d4db8c53419cdce010c09c7a9eb1aa4fbdece89798ddea621cf3d8fe18a36a8c3fb31b71c5d9a25ea5c74e73e12b7348b5dfaf8df
+Size: 362220
+MD5sum: 91a8ca245dd6eb1ff302c730d0f42fb9
+SHA256: 5425b1d4f53c78d849e31c88ef19a8f1fa152bfe9bf7ba68f01daf6c6e66dd3a
+SHA512: 31dcbc2852d09fa210e14504f9c6b0e18ec6b675de1e150870b24b3222b3e9496357339657c10b0e0e990d2def9045760b1f07d9aae01add13ddbb59b1dd3eb4
 
 Package: aleoo.liquidglass-rootless
 Name: Liquid Glass
@@ -123,8 +165,8 @@ Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 1284
 Filename: debs/aleoo.liquidglass-rootless_1.0.1_iphoneos-arm64.deb
-Size: 362362
-MD5sum: 7ca2d850ce9984a77b069232b39f15bd
-SHA256: e20b66a3a0f5022604b7ddf2d5af733652f8f99061051c9678a189e7ceb88346
-SHA512: ebb89a517ed8abf5326ba5c0f6cff79360ebff7c6c40ad5b513d4f07d6041dfe8d3a5c9e6b94b48ab0a3053782d034eb6a1bd5e8b67468213d2df6d6f8259ba3
+Size: 362510
+MD5sum: 0e357954b1bf39fd83a7792dfed6e262
+SHA256: 0fae5c585065e87bdda6731b4448f0333b09836c1e9f2eecc46bfc138be8780d
+SHA512: 9e22508d3cdfb18313ddd43d9373b315ddd30ccd103cb38244a3f5fa2930c3454651b775ab65606884403d119b0a8e8f0bd0e91ff94088f30c7920fc1f5a9aa0
 
